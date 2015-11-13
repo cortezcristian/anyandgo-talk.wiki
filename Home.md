@@ -4,3 +4,4 @@ About anyandgo!
 - Crud
 - Made for the Lazy Developer
 - Translations
+- Deliver High Quality
