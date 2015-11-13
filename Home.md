@@ -5,3 +5,10 @@ About anyandgo!
 - Made for the Lazy Developer
 - Translations
 - Deliver High Quality
+
+
+Lazy
+
+- Don't write html again! JADE / STYLUS
+- Don't refresh again! LiveReload
+- Don't include deps by hand! WireDep
