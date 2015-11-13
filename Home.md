@@ -12,3 +12,4 @@ Lazy
 - Don't write html again! JADE / STYLUS
 - Don't refresh again! LiveReload
 - Don't include deps by hand! WireDep
+- AutoLogin for Developers!
