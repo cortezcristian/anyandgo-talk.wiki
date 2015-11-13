@@ -14,7 +14,7 @@ Lazy
 - Don't include deps by hand! WireDep
 - AutoLogin for Developers!
 
-
+Key Points
 - ¿Qué es Anyandgo.io?
 - ¿Cómo empezar a usarlo? ¿A quién podría servirle? ¿Cuáles son sus componentes?
 - ¿Por qué usarlo? Impresionar a tu jefe
