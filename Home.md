@@ -11,10 +11,10 @@ About Me
 
 
 Key Points
-- ¿Qué es Anyandgo.io?
-- ¿Cómo empezar a usarlo? ¿A quién podría servirle? ¿Cuáles son sus componentes?
-- ¿Por qué usarlo? Impresionar a tu jefe
+- ¿Qué es Anyandgo.io? ¿Cómo empezar a usarlo?
+- ¿Por qué usarlo? Impresionar a tu jefe y/o Hacer tu vida mas fácil
 - ¿Qué sitios estan hechos con Anyandgo.io?
+-  ¿A quién podría servirle? ¿Cuáles son sus componentes?
 
 Lazy
 
