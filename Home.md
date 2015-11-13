@@ -15,7 +15,7 @@ Lazy
 - AutoLogin for Developers!
 
 
-¿Qué es Anyandgo.io?
-¿Cuáles son sus componentes?
-¿Por qué usarlo? Impresionar a tu jefe
-¿Qué sitios estan hechos con Anyandgo.io?
+- ¿Qué es Anyandgo.io?
+- ¿Cómo empezar a usarlo? ¿A quién podría servirle? ¿Cuáles son sus componentes?
+- ¿Por qué usarlo? Impresionar a tu jefe
+- ¿Qué sitios estan hechos con Anyandgo.io?
